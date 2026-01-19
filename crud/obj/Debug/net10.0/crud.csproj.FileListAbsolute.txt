@@ -1,0 +1,14 @@
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\bin\Debug\net10.0\crud.exe
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\bin\Debug\net10.0\crud.deps.json
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\bin\Debug\net10.0\crud.runtimeconfig.json
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\bin\Debug\net10.0\crud.dll
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\bin\Debug\net10.0\crud.pdb
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.AssemblyInfoInputs.cache
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.AssemblyInfo.cs
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.csproj.CoreCompileInputs.cache
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.dll
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\refint\crud.dll
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.pdb
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\crud.genruntimeconfig.cache
+C:\Users\rites\OneDrive\Desktop\crud csharp\crud\obj\Debug\net10.0\ref\crud.dll
